@@ -1,5 +1,9 @@
 # research-harness
 
+[![Stars](https://img.shields.io/github/stars/sneg55/research-harness)](https://github.com/sneg55/research-harness/stargazers)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?logo=claude&logoColor=fff)
+
 A reusable Claude Code setup for research and deliverable-writing projects. Clone
 it, fill in the placeholders, and you start with a memory system, writing/sourcing
 discipline, and pre-ship quality gates already wired up.
