@@ -53,7 +53,9 @@ directory. To pull them into a different project, copy the folder you want from
 
 | Piece | Path | Does |
 | --- | --- | --- |
-| Project instructions | `CLAUDE.md` | Memory system, git safety, writing/sourcing discipline, project placeholders |
+| Project instructions | `CLAUDE.md` | Kept lean because it loads every session: memory pointer, git safety, writing/sourcing discipline, project placeholders |
+| Scoped rules | `.claude/rules/` | Area rules with `paths:` frontmatter that load only when Claude touches a matching file |
+| Read denies | `.claude/settings.json` | `permissions.deny` keeps frozen and generated files out of reads and search |
 | Writing rules (canonical) | `docs/writing-rules.md` | The 14 rules (R1 to R14) in one place; the skill and agents reference it so nothing drifts |
 | Memory scaffold | `memory/` | `MEMORY.md` index plus the four-type memory format documented |
 | Research note template | `research/TEMPLATE.md` | Starting point for a note, with `[S#]` source markers and a Sources block |
